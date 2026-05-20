@@ -1,0 +1,189 @@
+
+:root {
+    --matcha-green: #556b2f;
+    --sage-light: #e8eae3;
+    --atelier-cream: #fbfbf9;
+    --matcha-dark: #1c1d1b;
+    --white: #ffffff;
+    --font-primary: 'Helvetica Neue', Arial, sans-serif;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: var(--font-primary);
+    background-color: var(--atelier-cream);
+    color: var(--matcha-dark);
+    line-height: 1.7;
+    letter-spacing: 0.05em;
+}
+
+
+header {
+    background-color: var(--white);
+    border-bottom: 1px solid var(--sage-light);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.5rem 10%;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo a {
+    font-size: 1.2rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    text-decoration: none;
+    color: var(--matcha-dark);
+    letter-spacing: 0.15em;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 2.5rem;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: var(--matcha-dark);
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    transition: color 0.3s ease;
+}
+
+nav ul li a:hover, nav ul li a.active {
+    color: var(--matcha-green);
+}
+
+
+main {
+    padding: 4rem 10%;
+    min-height: 80vh;
+}
+
+h1, h2 {
+    font-weight: 300;
+    text-transform: uppercase;
+    margin-bottom: 1.5rem;
+    letter-spacing: 0.1em;
+}
+
+/* Minimalist Elements & Grids */
+.hero {
+    text-align: center;
+    max-width: 600px;
+    margin: 4rem auto;
+}
+
+.hero p {
+    color: #666;
+    margin-bottom: 2rem;
+}
+
+.cta-button {
+    display: inline-block;
+    padding: 0.75rem 2rem;
+    border: 1px solid var(--matcha-dark);
+    color: var(--matcha-dark);
+    text-decoration: none;
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    transition: all 0.3s ease;
+}
+
+.cta-button:hover {
+    background-color: var(--matcha-dark);
+    color: var(--white);
+}
+
+
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 3rem;
+    margin-top: 2rem;
+}
+
+.product-card {
+    background: var(--white);
+    padding: 2rem;
+    border: 1px solid var(--sage-light);
+    text-align: center;
+}
+
+.product-card h3 {
+    font-weight: 400;
+    margin-bottom: 0.5rem;
+}
+
+.price {
+    font-size: 0.9rem;
+    color: var(--matcha-green);
+    margin-bottom: 1rem;
+}
+
+/* Responsive Form Styling */
+.form-box {
+    max-width: 500px;
+    margin: 0 auto;
+    background: var(--white);
+    padding: 3rem;
+    border: 1px solid var(--sage-light);
+}
+
+.form-group {
+    margin-bottom: 1.5rem;
+}
+
+.form-group label {
+    display: block;
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    margin-bottom: 0.5rem;
+}
+
+.form-group input, .form-group select, .form-group textarea {
+    width: 100%;
+    padding: 0.75rem;
+    border: 1px solid var(--sage-light);
+    background: var(--atelier-cream);
+    font-family: var(--font-primary);
+}
+
+.error {
+    color: #a30000;
+    font-size: 0.75rem;
+    display: block;
+    margin-top: 0.25rem;
+}
+
+footer {
+    text-align: center;
+    padding: 2rem;
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    border-top: 1px solid var(--sage-light);
+    background: var(--white);
+    color: #888;
+}
+
+
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        gap: 1rem;
+    }
+    nav ul {
+        gap: 1rem;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+}

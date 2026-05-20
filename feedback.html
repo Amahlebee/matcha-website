@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MATCHA & CO | Contact</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <div class="logo"><a href="index.html">MATCHA & CO</a></div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="locations.html">Locations</a></li>
+                <li><a href="feedback.html" class="active">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <div class="form-box">
+            <h2>Guest Inquiry</h2>
+            <form id="matchaForm" novalidate>
+                <div class="form-group">
+                    <label for="fullName">Name</label>
+                    <input type="text" id="fullName">
+                    <span class="error" id="nameError"></span>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email">
+                    <span class="error" id="emailError"></span>
+                </div>
+                <div class="form-group">
+                    <label for="orderSize">Preferred Serving Size</label>
+                    <select id="orderSize">
+                        <option value="">Select size preference...</option>
+                        <option value="standard">Standard (8 oz)</option>
+                        <option value="large">Large (12 oz)</option>
+                    </select>
+                    <span class="error" id="sizeError"></span>
+                </div>
+                <div class="form-group">
+                    <label for="comments">Inquiry / Feedback</label>
+                    <textarea id="comments" rows="4"></textarea>
+                    <span class="error" id="commentError"></span>
+                </div>
+                <button type="submit" class="cta-button" style="width:100%; cursor:pointer;">Submit Details</button>
+            </form>
+        </div>
+    </main>
+    <footer>&copy; 2026 MATCHA & CO. Crafted with Intention.</footer>
+    <script src="js/main.js"></script>
+</body>
+</html>
